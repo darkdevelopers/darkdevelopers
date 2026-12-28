@@ -67,24 +67,14 @@ final class Marco extends BackendDeveloper
 
 <table>
 <tr>
-<td width="50%" valign="top">
+<td width="100%" valign="top">
 
-### [PROJECT_ONE](https://github.com/YOUR_USERNAME/PROJECT_ONE)
+### [Groove and Land](https://github.com/darkdevelopers/groove_and_land)
 
-One sentence: what it does and who it is for.
+A digital gun safe for sport shooters and collectors. It tracks the round count of every firearm, logs past cleanings, shows when the next one is due, and keeps an eye on your ammo inventory.
 
 ![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=flat&logo=laravel&logoColor=white)
 ![MariaDB](https://img.shields.io/badge/MariaDB-003545?style=flat&logo=mariadb&logoColor=white)
-
-</td>
-<td width="50%" valign="top">
-
-### [PROJECT_TWO](https://github.com/YOUR_USERNAME/PROJECT_TWO)
-
-One sentence: which problem it solves.
-
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
-![Ansible](https://img.shields.io/badge/Ansible-EE0000?style=flat&logo=ansible&logoColor=white)
 
 </td>
 </tr>
