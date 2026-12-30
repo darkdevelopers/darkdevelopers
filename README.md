@@ -69,9 +69,9 @@ final class Marco extends BackendDeveloper
 <tr>
 <td width="100%" valign="top">
 
-### [Groove and Land](https://github.com/darkdevelopers/groove_and_land)
+### [Scrapify](https://github.com/darkdevelopers/sharify)
 
-A digital gun safe for sport shooters and collectors. It tracks the round count of every firearm, logs past cleanings, shows when the next one is due, and keeps an eye on your ammo inventory.
+A Laravel-based web scraper / crawler that extracts specific values from web pages using selectors. It is managed through a Filament backend.
 
 ![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=flat&logo=laravel&logoColor=white)
 ![MariaDB](https://img.shields.io/badge/MariaDB-003545?style=flat&logo=mariadb&logoColor=white)
