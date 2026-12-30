@@ -69,7 +69,7 @@ final class Marco extends BackendDeveloper
 <tr>
 <td width="100%" valign="top">
 
-### [Scrapify](https://github.com/darkdevelopers/sharify)
+### [Sharify](https://github.com/darkdevelopers/sharify)
 
 A Laravel-based web scraper / crawler that extracts specific values from web pages using selectors. It is managed through a Filament backend.
 
